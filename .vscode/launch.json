@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Diyabet Risk Tahmini",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "bash calistir.command",
+      "windows": { "command": ".\\calistir.bat" }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#1b64be"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5fa"
+textColor = "#17212e"
+borderColor = "#d3dce7"
+baseRadius = "6px"
+
+[server]
+port = 8502
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false

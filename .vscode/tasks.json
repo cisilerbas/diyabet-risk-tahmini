@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Uygulamayı çalıştır",
+      "type": "shell",
+      "command": "bash",
+      "args": ["calistir.command"],
+      "windows": { "command": ".\\calistir.bat", "args": [] },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    }
+  ]
+}
